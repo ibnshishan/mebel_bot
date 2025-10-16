@@ -1,1 +1,8 @@
-# Состояния для формы заказа
+from aiogram.fsm.state import State, StatesGroup
+
+
+class OrderForm(StatesGroup):
+	name = State()
+	phone = State()
+	comment = State()
+	confirm = State()
